@@ -38,6 +38,7 @@ public class NetworkBackpack : ModuleRules
 				"Engine",
 				"Slate",
 				"SlateCore",
+				"GenericFunctionHelper",
 				// ... add private dependencies that you statically link with here ...	
 			}
 			);

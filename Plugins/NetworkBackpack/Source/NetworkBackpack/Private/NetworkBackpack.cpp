@@ -3,6 +3,7 @@
 #include "NetworkBackpack.h"
 
 #define LOCTEXT_NAMESPACE "FNetworkBackpackModule"
+DEFINE_LOG_CATEGORY(LogNetworkBackpack);
 
 void FNetworkBackpackModule::StartupModule()
 {
